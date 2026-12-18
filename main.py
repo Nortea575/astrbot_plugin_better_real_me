@@ -29,7 +29,7 @@ from .presence import QQPresence
 from .schema import StateError
 from .sharing import SharingManager
 
-_VERSION = "1.0.0"
+_VERSION = "1.3.0"
 
 
 @register(

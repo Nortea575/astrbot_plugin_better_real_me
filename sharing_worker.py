@@ -372,7 +372,7 @@ class SharingManager:
                 result = await self._request_json(
                     "POST",
                     self._endpoint(server_url, "/api/v1/bind"),
-                    payload={"ticket": ticket, "agent_version": "1.0.0"},
+                    payload={"ticket": ticket, "agent_version": "1.3.0"},
                 )
             except StateError as exc:
                 self._record_error("绑定分享服务失败")

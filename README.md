@@ -1,12 +1,12 @@
 # Better Real Me · 更好的真实生活
 
-**1.0.0 · AstrBot 插件 · QQ · 作者 Xing**
+**1.3.0 · AstrBot 插件 · QQ · 作者 Xing**
 
 让机器人拥有对话之外也在继续的虚拟生活。
 
 Better Real Me 为 QQ 角色提供随时间变化的状态、每天的日程和可以移动的街区。即使无人聊天，角色也能按自身需要吃饭、洗澡、休息、工作和更换房间；再次聊天时，模型可以感知它当前的状态、活动与位置。
 
-[下载 1.0.0 插件安装包](https://github.com/Nortea575/astrbot_plugin_better_real_me/releases/download/v1.0.0/astrbot_plugin_better_real_me-1.0.0.zip) · [配套公网服务](https://github.com/Nortea575/better_real_me_share) · [版本说明](https://github.com/Nortea575/astrbot_plugin_better_real_me/releases/tag/v1.0.0)
+[下载 1.3.0 插件安装包](https://github.com/Nortea575/astrbot_plugin_better_real_me/releases/download/v1.3.0/astrbot_plugin_better_real_me-1.3.0.zip) · [配套公网服务](https://github.com/Nortea575/better_real_me_share) · [版本说明](https://github.com/Nortea575/astrbot_plugin_better_real_me/releases/tag/v1.3.0)
 
 [快速开始](#快速开始) · [街区生活](#街区生活) · [聊天指令](#聊天指令) · [公网分享](#公网分享) · [LivingMemory](#livingmemory)
 
@@ -49,7 +49,7 @@ Better Real Me 为 QQ 角色提供随时间变化的状态、每天的日程和�
    https://github.com/Nortea575/astrbot_plugin_better_real_me
    ```
 
-   也可以选择 **从文件安装**，上传 [1.0.0 插件 ZIP 安装包](https://github.com/Nortea575/astrbot_plugin_better_real_me/releases/download/v1.0.0/astrbot_plugin_better_real_me-1.0.0.zip)。
+   也可以选择 **从文件安装**，上传 [1.3.0 插件 ZIP 安装包](https://github.com/Nortea575/astrbot_plugin_better_real_me/releases/download/v1.3.0/astrbot_plugin_better_real_me-1.3.0.zip)。
 2. 确认插件加载成功，打开插件的可视化视图 **更好的真实生活**。
 3. 保持 QQ 连接在线。页面会自动识别登录的真实 QQ 账号，无需先发送聊天消息。
 4. 进入 **生活预设**，找到对应 QQ，点击 **启用街区生活**。
@@ -127,7 +127,7 @@ LivingMemory 是可选的记忆集成。安装并启用兼容的 LivingMemory �
 
 ### 部署与绑定
 
-1. 下载 [公网服务安装包](https://github.com/Nortea575/better_real_me_share/releases/download/v1.0.0/better_real_me_share-1.0.0-linux.tar.gz)，在可访问的服务器上安装，并设置域名或 IP 形式的对外访问地址。
+1. 下载 [公网服务安装包](https://github.com/Nortea575/better_real_me_share/releases/download/v0.2.0/better_real_me_share-0.2.0-linux.tar.gz)，在可访问的服务器上安装，并设置域名或 IP 形式的对外访问地址。
 2. 通过安装时输出的首次设置链接，设置管理员密码。
 3. 在服务管理页取得一次性绑定链接，粘贴到插件的 **公网分享** 面板。
 4. 确认 QQ 账号及需要展示的内容，点击 **绑定并开启分享**。仅有一个已识别 QQ 时会自动选中。
